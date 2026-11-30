@@ -1,3 +1,3 @@
-2.4.4
-ArchmageCombatAI_Update_2.4.4.zip
-27abd349dacffee34fef6162eee52b5b6c1979bdcf196f53e889955e4d0e9382
+2.4.5
+ArchmageCombatAI_Update_2.4.5.zip
+3bf2cb00f430a6439efa19c1311d7ad9140d0f30afb661e01026d589c52cb96c
