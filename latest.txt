@@ -1,3 +1,3 @@
-2.3.8
-ArchmageCombatAI_Update_2.3.8.zip
-ce495b6930c85aedfa38988fe31c734cc82dacea5e7a910924d89aa108aa33b0
+2.3.9
+ArchmageCombatAI_Update_2.3.9.zip
+5f8f61d17d62e4e04939fa415c2062f5062b1f2f56b51f4f2f9b75c799229028
