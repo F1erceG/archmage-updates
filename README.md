@@ -10,7 +10,7 @@ An unofficial fan mod (UE4SS Lua) that helps with the combat in **RuneScape: Dra
 - Auto block, perfect parry and dodge, timed from the **exact attack timings in the game files** (324 enemy attacks, including the DLC regions)
 - Rolls timed into the game's invulnerability window (0.15 – 0.75 s of a roll)
 - Dodges projectiles, homing shots, ground waves and damage areas (Imaru, Velgar, Fuzan, Kalphite Queen, Black Knight Titan …)
-- Learns any timing it doesn't know yet and gets better the more you fight
+- Learns any timing it doesn't know yet from **your own** fights and gets better the more you play (every player builds their own data; updates never touch it)
 
 **Attack & runes**
 - Hold left click to keep attacking, faster casting, casting while moving
