@@ -40,7 +40,7 @@ Combat automation (auto block / parry / dodge, auto rune swap, hold-to-attack, f
 | Key | |
 |---|---|
 | **F6** | Mod menu (Defence / Attack / Runes / Extras) |
-| **Ctrl + Delete** | Tools: learned data, update check, uninstall |
+| **Ctrl + Delete** | Test tools: enemy / boss spawns, teleports, god mode, items, learned data, uninstall. **Warning:** they can break a save (spawned bosses can't be removed) — back up first |
 | **Arrow keys** | Move / change inside a menu |
 
 ## Updates
